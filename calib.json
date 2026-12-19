@@ -1,0 +1,13 @@
+{
+ "thresholds": {
+  "fastdetect": 1.418,
+  "vanguard": 9.901,
+  "fakespot": 4.462
+ },
+ "sd": {
+  "fastdetect": 0.9241026187835557,
+  "vanguard": 5.535223486586794,
+  "fakespot": 4.380869564783773
+ },
+ "note": "5% of 69 human essays flagged at each cutoff; sd of those human scores"
+}

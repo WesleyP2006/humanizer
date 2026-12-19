@@ -1,0 +1,17 @@
+# Whitelist: ignore everything, then allow only the files the app needs.
+# Models, datasets, outputs, notes and saved chats stay on this Mac.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/app.py
+!/swaps.py
+!/humanize.py
+!/ui.html
+!/calib.json
+!/models/
+/models/*
+!/models/humanizer12b/
+/models/humanizer12b/*
+!/models/humanizer12b/Modelfile
+!/models/humanizer12b/prompt_format.json
